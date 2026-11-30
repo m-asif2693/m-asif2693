@@ -1,38 +1,33 @@
-# Hi, I'm Hafiz Muhammad Asif 👋
+## Hi, I'm Asif
 
-**Senior Full-Stack Engineer · AI / Agentic Systems** — Karachi, Pakistan
+I'm a full-stack engineer from Karachi. I've been writing software professionally since 2017, mostly with Node.js, Angular, React and MongoDB, and these days a fair amount of Python too.
 
-I've spent 9+ years building and shipping production web and mobile products with Node.js, Angular, React and MongoDB on AWS. These days most of my side work is applied AI: LangGraph multi-agent workflows, RAG pipelines and custom MCP servers.
+I'm currently a Senior Full-Stack Engineer at 101 Dev, where I work on a large .NET Core product. Before that I spent five years at AutoLeap, a SaaS product for auto repair shops, working remotely. I went from writing features to leading a team of five or six developers there. I also put a proper testing setup in place, which cut our production bugs by about a quarter, and I moved our releases onto CI/CD so shipping took hours instead of days.
 
-- 🏢 Senior Full-Stack Engineer at **101 Dev** (2025–present). Before that I spent 5 years at **AutoLeap**, where I led a team of 5–6 developers.
-- 🛍️ Building **[Brand Tijara](https://brandtijara.com)**, a platform with 450+ Pakistani brands
-- 🤖 Currently exploring multi-agent orchestration, human-in-the-loop flows and production RAG
-- 🤝 Open to Senior Full-Stack / AI Engineer roles (remote or Karachi)
+Outside my day job I run [Brand Tijara](https://brandtijara.com), an online store for Pakistani brands. It started as a side project and now has more than 450 brands on it. I built it with Next.js, Node and MongoDB, and I still handle most of the tech myself.
 
----
+### What I'm working on lately
 
-### 🔭 Featured projects
+Lately I've been spending most of my free time on AI agents. I've written a few MCP servers for things I actually use day to day: searching a codebase, reviewing pull requests, pulling tickets from Jira, and querying MongoDB. I've also built several LangGraph workflows to understand how multi-agent systems behave once you add retries, branching and a human approval step.
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**medidoc-ai**](https://github.com/m-asif2693/medidoc-ai) | Medical document assistant built with HIPAA in mind: OCR, structured lab extraction, FHIR R4 / LOINC export, and hybrid RAG with page-level citations | FastAPI · Next.js · Node/TS · pgvector · Docker |
-| [**ecommerce-agent-council**](https://github.com/m-asif2693/ecommerce-agent-council) | Five specialist agents (research, review, SEO, pricing, risk) run in parallel on a product listing, and their findings are merged into a single verdict | Python · LangGraph |
-| [**langgraph-blog-generator**](https://github.com/m-asif2693/langgraph-blog-generator) | Chained LLM pipeline that outlines, writes, reviews and SEO-optimises blog posts | Python · LangGraph · LangChain · Gemini |
-| [**Ride-sharing**](https://github.com/m-asif2693/travelmind) | AI travel planning assistant | Python |
-| [**AI travel planning assistant**](https://github.com/m-asif2693/ride-with-me) | Ride-sharing app | TypeScript |
+Some of that work is public:
 
----
+- **[medidoc-ai](https://github.com/m-asif2693/medidoc-ai)** reads medical documents (including scanned ones), pulls out lab results, and exports them as FHIR. You can ask questions about a report and it shows which page each answer came from. FastAPI, Next.js, pgvector, Docker.
+- **[ecommerce-agent-council](https://github.com/m-asif2693/ecommerce-agent-council)** gives a product listing to five agents at once (research, reviews, SEO, pricing, risk) and merges their opinions.
+- **[langgraph-blog-generator](https://github.com/m-asif2693/langgraph-blog-generator)** outlines, writes, reviews and SEO-checks a blog post in steps.
 
-### 🛠️ Tech I work with
+### Other things I've built
 
-**Backend:** Node.js · NestJS · Express · Python · FastAPI · .NET Core · REST · WebSockets
-**Frontend:** Angular · React · Next.js · React Native · TypeScript · RxJS · NgRx · Redux Toolkit
-**Data:** MongoDB · PostgreSQL · MySQL · Redis · pgvector · RabbitMQ
-**AI:** LangGraph · LangChain · RAG · MCP servers · Gemini / OpenAI APIs
-**Cloud & DevOps:** AWS (EC2, IAM, VPC, Route 53) · Docker · GitHub Actions · CI/CD
+- The backend for **Kick Arena**, a multiplayer football game with WebSocket matchmaking
+- **Sanam / Rai Alnadhar**, a mobile app that passed 50K downloads
+- The game backend for **TAMR**, a date-farm tycoon game
+- An internal HR system for **Feroze1888 Mills**, built with React, .NET Core and PostgreSQL
+- Course platforms, sales funnels and a React Native app during my agency days at Vortex Innovations
 
----
+### Tools I use most
 
-### 📫 Reach me
+Node.js, NestJS, Express, Python, FastAPI, .NET Core · Angular, React, Next.js, React Native, TypeScript · MongoDB, PostgreSQL, MySQL, Redis, RabbitMQ · AWS, Docker, GitHub Actions · LangGraph, LangChain
 
-[LinkedIn](https://www.linkedin.com/in/hafizmuhammadasif/) · [Brand Tijara](https://brandtijara.com)
+I studied at the University of Karachi (BS Mathematical Science, then an MCS at UBIT).
+
+I'm open to senior full-stack or AI engineering roles, remote or in Karachi. The easiest way to reach me is on [LinkedIn](https://www.linkedin.com/in/hafizmuhammadasif/).
